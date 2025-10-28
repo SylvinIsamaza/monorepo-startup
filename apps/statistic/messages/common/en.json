@@ -1,0 +1,29 @@
+{
+  "title": "Land Officer Dashboard",
+  "testButton": "Test Button",
+  "sampleData": "Sample Data",
+  "page": "Page",
+  "content": "This is content for page",
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to the dashboard"
+  },
+  "navbar": {
+    "searchPlaceholder": "Search...",
+    "notifications": "Notifications"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "landRegistration": "Land Registration",
+    "landTax": "Land Tax",
+    "landTransfer": "Land Transfer",
+    "communication": "Communication",
+    "conflict": "Conflict Resolution",
+    "modification": "Modification",
+    "tableau": "Tableau"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français"
+  }
+}

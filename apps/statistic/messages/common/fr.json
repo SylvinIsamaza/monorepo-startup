@@ -1,0 +1,29 @@
+{
+  "title": "Tableau de bord de l'agent foncier",
+  "testButton": "Bouton de test",
+  "sampleData": "Données d'exemple",
+  "page": "Page",
+  "content": "Ceci est le contenu de la page",
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bienvenue sur le tableau de bord"
+  },
+  "navbar": {
+    "searchPlaceholder": "Rechercher...",
+    "notifications": "Notifications"
+  },
+  "sidebar": {
+    "dashboard": "Tableau de bord",
+    "landRegistration": "Enregistrement foncier",
+    "landTax": "Impôt foncier",
+    "landTransfer": "Transfert foncier",
+    "communication": "Communication",
+    "conflict": "Résolution de conflits",
+    "modification": "Modification",
+    "tableau": "Tableau"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français"
+  }
+}

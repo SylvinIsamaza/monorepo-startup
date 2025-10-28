@@ -1,0 +1,44 @@
+# name: CI
+
+# on:
+#   push:
+#     branches: [ main ]
+#   pull_request:
+#     branches: [ main ]
+
+<<<<<<< HEAD
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Enable corepack
+        run: corepack enable
+      - name: Install deps
+        run: pnpm install --frozen-lockfile
+      - name: Type-check
+        run: pnpm type-check
+      - name: Unit tests
+        run: pnpm test:unit -- --run
+=======
+# jobs:
+#   test:
+#     runs-on: ubuntu-latest
+#     steps:
+#       - uses: actions/checkout@v4
+#       - uses: actions/setup-node@v4
+#         with:
+#           node-version: 20
+#       - name: Enable corepack
+#         run: corepack enable
+#       - name: Install deps
+#         run: pnpm install --frozen-lockfile
+#       - name: Type-check
+#         run: pnpm type-check
+#       - name: Unit tests
+#         run: pnpm test:unit -- --run
+
+>>>>>>> 25aa73f6d9677e1f66be1fc4e205b93576669fb7

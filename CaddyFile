@@ -1,0 +1,13 @@
+{
+    email your-real-email@domain.com
+}
+
+rdbtr.loxohost.com {
+    file_server /public/* {
+        root /app/frontend-service/app-frontend/public
+    }
+
+    reverse_proxy /* localhost:5500 {
+        health_timeout 5s
+    }
+}
